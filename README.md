@@ -10,6 +10,7 @@ Each skill is a folder with a `SKILL.md`. This works with Claude Code, Cursor, C
 | --- | --- |
 | [josh-design-principles](skills/josh-design-principles/SKILL.md) | My design laws for building and reviewing UI. Simplicity first. Design system before code. |
 | [git-cleanup](skills/git-cleanup/SKILL.md) | Tidy a repo. Prune merged branches, drop stale stashes, update main. Asks before risky deletes. |
+| [blender-character-hands](skills/blender-character-hands/SKILL.md) | Fix, rig, bake, weapon-fit, and 360°-verify 3D game character hands in headless Blender (16-bone DQ rigs, 3mm cage bakes, per-finger BVH contact curl solver, 5-check verifier). |
 
 ## Install
 
